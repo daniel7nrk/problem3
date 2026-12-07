@@ -1,0 +1,97 @@
+.page {
+  min-height: 100vh;
+  padding: 32px 64px;
+  background: #ffffff;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  box-sizing: border-box;
+}
+
+.page-title {
+  margin: 0;
+  font-size: 48px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #000000;
+}
+
+.page-subtitle {
+  margin: 12px 0 0;
+  font-size: 20px;
+  color: #6b6b6b;
+}
+
+/* Card: two columns so the input and button share a row */
+.card {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  column-gap: 12px;
+  align-items: center;
+  margin-top: 56px;
+  padding: 40px;
+  background: #ffffff;
+  border: 1px solid #e5e5e5;
+  border-radius: 28px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.card-title,
+.card-description {
+  grid-column: 1 / -1; /* span both columns */
+  margin: 0;
+}
+
+.card-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #000000;
+}
+
+.card-description {
+  margin-top: 8px;
+  font-size: 20px;
+  color: #6b6b6b;
+}
+
+.url-input {
+  height: 56px;
+  margin-top: 40px;
+  padding: 0 20px;
+  font-size: 20px;
+  color: #000000;
+  background: #ffffff;
+  border: 2px solid #d4d4d4;
+  border-radius: 16px;
+  box-shadow: 0 0 0 4px #e5e5e5;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.url-input::placeholder {
+  color: #a3a3a3;
+}
+
+.url-input:focus {
+  border-color: #a3a3a3;
+}
+
+.fetch-button {
+  height: 56px;
+  margin-top: 40px;
+  padding: 0 32px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #ffffff;
+  background: #262626;
+  border: none;
+  border-radius: 16px;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+
+.fetch-button:hover {
+  background: #404040;
+}
+
+.fetch-button:active {
+  transform: scale(0.97);
+}
